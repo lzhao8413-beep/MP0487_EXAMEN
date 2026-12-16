@@ -1,0 +1,13 @@
+name: airlines
+description: A command-line airline management system for handling flights, bookings, passenger information, and flight operations.
+version: 1.0.0
+repository: https://github.com/my_org/airlines_management
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
