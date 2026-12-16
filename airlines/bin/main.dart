@@ -311,7 +311,7 @@ void viewPassengerBookings(List<Booking> bookings, List<Flight> flights, List<Pa
   String? email = stdin.readLineSync() ?? '';
 
   Passenger? passenger = passengers.firstWhere(
-    (p) => p.name == email,
+    (p) => p.email == email,
     orElse: () => Passenger(
       id: 0,
       name: '',
